@@ -80,6 +80,6 @@ Import it into Terraform state instead of trying to create it again:
 
 ```bash
 terraform import aws_iam_openid_connect_provider.github arn:aws:iam::110844250998:oidc-provider/token.actions.githubusercontent.com
-```
+``` 
 
 Then run `terraform plan` and review any changes before applying.
