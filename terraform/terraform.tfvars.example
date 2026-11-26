@@ -1,0 +1,7 @@
+aws_region        = "eu-central-1"
+aws_profile       = "test"
+aws_account_id    = "110844250998"
+github_owner      = "AbanobAyad22"
+github_repository = "REPLACE_WITH_YOUR_REPOSITORY"
+github_branch     = "main"
+iam_role_name    = "GitHubFullAccessRole"
