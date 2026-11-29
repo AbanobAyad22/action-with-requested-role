@@ -22,7 +22,7 @@ jobs:
         with:
           role-to-assume: arn:aws:iam::110844250998:role/GitHubFullAccessRole
           aws-region: eu-central-1
-          role-session-name: GitHubActionsSession
+          role-session-name: GitHubFullAccessRole
 
       - name: Verify AWS access
         run: |

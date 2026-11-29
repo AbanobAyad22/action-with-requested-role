@@ -53,9 +53,9 @@ jobs:
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@v6.3.1
         with:
-          role-to-assume: arn:aws:iam::110844250998:role/githunaccess 
+          role-to-assume: arn:aws:iam::110844250998:role/GitHubFullAccessRole
           aws-region: eu-central-1
-          role-session-name: githunaccess
+          role-session-name: GitHubFullAccessRole
 
       - name: Verify AWS access
         run: |
