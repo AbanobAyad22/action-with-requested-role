@@ -31,7 +31,7 @@ variable "github_owner" {
 variable "github_repository" {
   description = "Exact GitHub repository name permitted to assume the role."
   type        = string
-  default     = "githubactions"
+  default     = "action-with-requested-role"
 }
 
 variable "github_branch" {

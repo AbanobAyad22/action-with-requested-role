@@ -1,54 +1,54 @@
-on: 
-    push:
-        branches:
-            - main
-        paths:
-            - 'src/**'
-        paths-ignore:
-            - 'images/**'
+# on: 
+#     push:
+#         branches:
+#             - main
+#         paths:
+#             - 'src/**'
+#         paths-ignore:
+#             - 'images/**'
 
-    issues:
-        types:
-            - opened
-    workflow_dispatch:
-        inputs:
-            environment:
-                description: "choose an environment"
-                required: true
-                type: choice
-                options:
-                    - dev
-                    - test
-    schedule: 
-        - cron: "* * * * *" 
+#     issues:
+#         types:
+#             - opened
+#     workflow_dispatch:
+#         inputs:
+#             environment:
+#                 description: "choose an environment"
+#                 required: true
+#                 type: choice
+#                 options:
+#                     - dev
+#                     - test
+#     schedule: 
+#         - cron: "* * * * *" 
 
-jobs: 
-    print-hello:
-         runs-on: ubuntu-latest
+# jobs: 
+#     print-hello:
+#          runs-on: ubuntu-latest
          
-         steps: 
-            - name: pwd
-              run: pwd
+#          steps: 
+#             - name: pwd
+#               run: pwd
               
               
-            - name: print hello 
-              run: echo "welcome to your first workflow"
+#             - name: print hello 
+#               run: echo "welcome to your first workflow"
 
-            - name: print env 
-              run: echo "${{ inputs.environment }}"              
-
-
-    print-welcome:
-            runs-on: ubuntu-latest
-            needs: print-hello
-            steps: 
-                - name: print hi 
-                  run: echo "hi"              
+#             - name: print env 
+#               run: echo "${{ inputs.environment }}"              
 
 
-    print-hi:
-            runs-on: ubuntu-latest
-            needs: print-hello
-            steps: 
-                - name: print hi 
-                  run: echo "welcome"                                
+#     print-welcome:
+#             runs-on: ubuntu-latest
+#             needs: print-hello
+#             steps: 
+#                 - name: print hi 
+#                   run: echo "hi"              
+
+
+#     print-hi:
+#             runs-on: ubuntu-latest
+#             needs: print-hello
+#             steps: 
+#                 - name: print hi 
+#                   run: echo "welcome"                                
