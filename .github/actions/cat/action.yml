@@ -1,20 +1,18 @@
 name: list directories
 description: "custom action to list all directories"
 
-# inputs: 
-#   path:
-#     describtion: 
-#     required: true
-#     default: "."
+inputs: 
+  path:
+    description: "path to list directories"
+    required: true
+    default: "."
 
 
 runs: 
   using: "composite"
   steps: 
-    - name: checkout
-      uses: actions/checkout@v3
     - name: hi
       shell: bash
       run: | 
-        echo "all directories: "
-        ls . 
+        echo "all directories: in ${{ inputs.path }}"
+        ls ${{ inputs.path }}
