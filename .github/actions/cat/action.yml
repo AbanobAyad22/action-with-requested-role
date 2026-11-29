@@ -11,6 +11,8 @@ description: "custom action to list all directories"
 runs: 
   using: "composite"
   steps: 
+    - name: che`ckout
+      uses: actions/checkout@v3
     - name: hi
       shell: bash
       run: | 

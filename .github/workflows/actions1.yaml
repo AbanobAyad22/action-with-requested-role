@@ -10,7 +10,5 @@ jobs:
     test_list:
         runs-on: ubuntu-latest
         steps: 
-            - name: checkout
-              uses: actions/checkout@v3
             - name: list directories
               uses: ./.github/actions/cat            
