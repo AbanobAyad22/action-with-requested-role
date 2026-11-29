@@ -55,7 +55,8 @@ data "aws_iam_policy_document" "github_assume_role" {
     condition {
       test     = "StringEquals"
       variable = "token.actions.githubusercontent.com:sub"
-      values   = ["repo:${var.github_owner}@118727612/${var.github_repository}@1470479928:ref:refs/heads/${var.github_branch}"]
+      values   = ["repo:${var.github_owner}@118727612/${var.github_repository}@1473522858:ref:refs/heads/${var.github_branch}"
+      ]
     }
   }
 }
