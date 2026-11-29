@@ -14,5 +14,5 @@ jobs:
               uses: actions/checkout@v3
             - name: list directories
               uses: ./.github/actions/cat
-            #   with:
-                # path: .
+              with:
+                path: ./githubaction
